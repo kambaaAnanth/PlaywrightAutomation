@@ -59,12 +59,11 @@
     </dependency>
 
     <!-- Extent Report Adapter -->
-    <dependency>
-      <groupId>tech.grasshopper</groupId>
-      <artifactId>extentreports-cucumber7-adapter</artifactId>
-      <version>${extent.version}</version>
-      <scope>test</scope>
-    </dependency>
+ <dependency>
+  <groupId>com.aventstack</groupId>
+  <artifactId>extentreports</artifactId>
+  <version>5.1.1</version>
+</dependency>
 
   </dependencies>
 
